@@ -19,6 +19,8 @@ function Navbar() {
           <li><a href="#experience" className="transition hover:text-cyan-400">Experience</a></li>
           <li><a href="#projects" className="transition hover:text-cyan-400">Projects</a></li>
           <li><a href="#contact" className="transition hover:text-cyan-400">Contact</a></li>
+          <li><a href="#education" className="transition hover:text-cyan-400">Education</a></li>
+
         </ul>
 
         {/* Resume Button */}
